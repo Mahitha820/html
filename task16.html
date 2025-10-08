@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JS Events and Methods Demo</title>
+</head>
+<body>
+  <h2>JavaScript Events and Methods Example</h2>
+
+  <!-- 4 events -->
+  <button id="btnClick">Click Me (onclick)</button><br><br>
+
+  <input type="text" id="textInput" placeholder="Type something (onchange)">
+  <p id="textOutput"></p><br>
+
+  <div id="hoverDiv" style="width:150px; height:50px; background-color:lightblue; text-align:center; line-height:50px;">
+    Hover Here (onmouseover/onmouseout)
+  </div>
+
+  <p id="methodOutput"></p>
+
+  <script>
+    // 1️⃣ Event: onclick
+    document.getElementById("btnClick").onclick = function() {
+      alert("Button was clicked!");
+    };
+
+    // 2️⃣ Event: onchange
+    document.getElementById("textInput").onchange = function() {
+      document.getElementById("textOutput").innerText =
+        "You typed: " + this.value;
+    };
+
+    // 3️⃣ Event: onmouseover
+    document.getElementById("hoverDiv").onmouseover = function() {
+      this.style.backgroundColor = "yellow";
+      this.innerText = "Mouse Over!";
+    };
+
+    // 4️⃣ Event: onmouseout
+    document.getElementById("hoverDiv").onmouseout = function() {
+      this.style.backgroundColor = "lightblue";
+      this.innerText = "Hover Here (onmouseover/onmouseout)";
+    };
+
+    // -------------------
+    // 4 JavaScript Methods:
+    // -------------------
+
+    // Method 1: toUpperCase()
+    let name = "hello";
+    console.log(name.toUpperCase()); // "HELLO"
+
+    // Method 2: Math.max()
+    console.log("Max number:", Math.max(10, 50, 30)); // 50
+
+    // Method 3: Array.push()
+    let fruits = ["Apple", "Banana"];
+    fruits.push("Orange"); // adds new item
+    console.log("Fruits array:", fruits);
+
+    // Method 4: Date() method
+    let now = new Date();
+    document.getElementById("methodOutput").innerText =
+      "Current Date & Time: " + now;
+  </script>
+</body>
+</html>

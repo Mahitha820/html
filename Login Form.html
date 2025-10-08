@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Login Form</title>
+    <style>
+      body {
+        font-family: Verdana;
+      }
+      h1 {
+        color: greenyellow;
+        text-align: center;
+      }
+      form {
+        background-color: grey;
+        padding: 20;
+        width: 350px;
+        margin: auto;
+        border: 1px solid black;
+      }
+      label {
+        display: block;
+        margin-top: 30px;
+      }
+      input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Login Form</h1>
+    <form action="#">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <br /><br />
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+    </form>
+  </body>
+</html>

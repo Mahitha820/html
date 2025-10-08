@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Media Query</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+    }
+
+    .box {
+      background: lightblue;
+      width: 30%;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    /* ---- 1. Default screen styles ---- */
+    @media screen {
+      body {
+        background: #f9f9f9;
+      }
+    }
+
+    /* ---- 2. Small screens (phones) ---- */
+    @media screen and (max-width: 600px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .box {
+        width: 80%;
+        margin-bottom: 15px;
+        background: lightgreen;
+      }
+      header {
+        font-size: 1.2em;
+      }
+    }
+
+    /* ---- 3. Large screens ---- */
+    @media screen and (min-width: 1000px) {
+      .box {
+        font-size: 1.5em;
+        background: lightcoral;
+      }
+    }
+
+    /* ---- 4. Print styling ---- */
+    @media print {
+      header {
+        background: black;
+        color: white;
+      }
+      .box {
+        background: white;
+        color: black;
+        border: 1px solid black;
+      }
+      body {
+        background: white;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Responsive Page</h1>
+  </header>
+
+  <div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+  </div>
+
+  <p style="text-align: right;">
+    Resize the browser to see changes for <b>@media screen and (max-width:600px)</b>.<br>
+    Try print preview (Ctrl+P) to see print styling.
+  </p>
+
+</body>
+</html>

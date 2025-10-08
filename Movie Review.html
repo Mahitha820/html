@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Titanic Movie Review</title>
+    <style>
+      body {
+        background-color:whitesmoke ;
+        font-family: Arial, sans-serif;
+      }
+      h1 {
+        color: green;
+        text-align: center;
+      }
+      h2 {
+        text-align: center;
+        color: navy;
+      }
+      form {
+        background-color: black;
+        padding: 30px;
+        width: 150px;
+        margin: auto;
+        border: 2px solid white;
+      }
+      label {
+        display: block;
+        margin-top: 30px;
+      }
+      input,
+      textarea,
+      select {
+        width: 65%;
+        padding: 15px;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Titanic Movie Review</h1>
+    <h2>Movie: Titanic</h2>
+
+    
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="rating">Rating (1 to 5):</label>
+      <select id="rating" name="rating" required>
+        <option>--Select--</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+      </select>
+
+      <label for="review">Your Review:</label>
+      <textarea id="review" name="review" rows="4" required></textarea>
+
+      <br /><br />
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+    </form>
+  </body>
+</html>

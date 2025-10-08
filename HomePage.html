@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+  <style>
+    /* Global Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background: #ffffff;
+      color: #333;
+      transition: all 0.3s ease;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0056d2;
+      padding: 1rem 2rem;
+      color: white;
+    }
+
+    .navbar .logo {
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
+
+    .navbar .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .navbar .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    .navbar .nav-links a.active {
+      border-bottom: 2px solid yellow;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      padding: 2rem;
+      background: url('attachment/logo.jpg') center/cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.4); /* overlay */
+      z-index: 1;
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      padding: 2rem;
+      background: rgba(0,0,0,0.7);
+      border-radius: 15px;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+
+    .hero-text .btn {
+      display: inline-block;
+      padding: 0.7rem 1.2rem;
+      background: yellow;
+      color: #333;
+      font-weight: bold;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .hero-text .btn:hover {
+      background: orange;
+    }
+
+    /* Sections */
+    section {
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      align-items: stretch; /* equal height */
+    }
+
+    .card {
+      background: #f9f9f9;
+      padding: 1.5rem;
+      border-radius: 10px;
+      width: 280px;
+      min-height: 150px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, background-color 0.3s, color 0.3s;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      text-align: center;
+      flex: 1 1 280px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      flex-shrink: 0;
+    }
+
+    .card i {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #0056d2;
+      flex-shrink: 0;
+    }
+
+    /* Hover Effect */
+    .card:hover {
+      transform: translateY(-5px);
+      background-color: #000000;
+      color: #fff;
+    }
+
+    .card:hover i {
+      color: #ffcc00;
+    }
+
+    /* Footer */
+    footer {
+      background: #0056d2;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    footer a {
+      color: yellow;
+      text-decoration: none;
+      margin: 0 5px;
+    }
+
+    /* Responsive Hero Text */
+    @media (max-width: 768px) {
+      .hero-text h1 {
+        font-size: 2.2rem;
+      }
+      .hero-text p {
+        font-size: 1rem;
+      }
+      .hero-text {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🎓 College Hub</div>
+      <ul class="nav-links">
+        <li><a href="HomePage.html" class="active">Home</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to College Hub</h1>
+      <p>Your one-stop portal for all academic programs and course details.</p>
+      <a href="programs.html" class="btn">Explore Programs</a>
+    </div>
+  </section>
+
+  <!-- Programs Showcase -->
+  <section class="programs">
+    <h2>Our Programs</h2>
+    <div class="cards">
+      <div class="card" onclick="window.location.href='Programs.html#ug-programs';">
+        <img src="attachment/Ug.webp" alt="Undergraduate Programs">
+        <h3>Undergraduate (UG)</h3>
+        <p>Bachelor's degree programs across Engineering, Science, Commerce, Arts, and Medical fields.</p>
+      </div>
+      <div class="card"onclick="window.location.href='Programs.html#pg-programs';">
+        <img src="attachment/PG.jpg" alt="Postgraduate Programs">
+        <h3>Postgraduate (PG)</h3>
+        <p>Master's degree programs in Engineering, IT, Management, Science, Arts, and Health Sciences.</p>
+      </div>
+      <div class="card"onclick="window.location.href='Programs.html#phd-programs';">
+        <img src="attachment/phd.png" alt="Doctoral Programs">
+        <h3>Doctoral Programs</h3>
+        <p>Ph.D. programs in Engineering, Science, Management, Arts, Law, Medicine, and more.</p>
+      </div>
+      <div class="card"onclick="window.location.href='Programs.html#vocational-programs';">
+        <img src="attachment/vocational.webp" alt="Professional & Vocational Programs">
+        <h3>Professional & Vocational</h3>
+        <p>Diplomas, Teacher Training, and Certificate courses in emerging fields.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- Highlights -->
+<section class="highlights">
+  <h2>Why Choose Us?</h2>
+  <div class="cards">
+    <div class="card">
+      <i class="fas fa-database"></i>
+      <h3>Centralized Info</h3>
+      <p>All academic programs and subjects in one hub.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-users"></i>
+      <h3>User Friendly</h3>
+      <p>Simple design that saves time and reduces confusion.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Reliable</h3>
+      <p>Updated and verified data for students and faculty.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-lightbulb"></i>
+      <h3>Innovative</h3>
+      <p>Constantly updated features to improve the learning experience.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-users-cog"></i>
+      <h3>Supportive</h3>
+      <p>Dedicated help and guidance for students navigating courses.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-globe"></i>
+      <h3>Accessible Anywhere</h3>
+      <p>Access program information from any device, anytime, anywhere.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-graduation-cap"></i>
+      <h3>Expert Faculty</h3>
+      <p>Learn from experienced faculty and industry professionals.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-award"></i>
+      <h3>Certified Programs</h3>
+      <p>All programs are accredited and recognized nationally and internationally.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <h2>What Students Say</h2>
+  <div class="cards">
+    <div class="card">
+      <p>"College Hub made course selection so easy and clear! I could compare programs and choose the right one without confusion."</p>
+      <h4>- Meghana, B.Tech Computer Science, 3rd Year</h4>
+    </div>
+    <div class="card">
+      <p>"I saved hours finding the right program info in one place. The portal is user-friendly and very detailed."</p>
+      <h4>- Mahitha, MBA Finance, 2nd Year</h4>
+    </div>
+    <div class="card">
+      <p>"The detailed course descriptions helped me plan my academic path better than ever."</p>
+      <h4>- Rohit, B.Sc. Physics, 2nd Year</h4>
+    </div>
+    <div class="card">
+      <p>"I love how all programs are in one place. It made my university decision so much easier."</p>
+      <h4>- Ananya, M.Tech Data Science, 1st Year</h4>
+    </div>
+    <div class="card">
+      <p>"From UG to vocational courses, everything is well-organized. Great resource for new students!"</p>
+      <h4>- Siddharth, BBA Marketing, 3rd Year</h4>
+    </div>
+    <div class="card">
+      <p>"The platform’s clarity and structured information helped me choose my elective courses without any hassle."</p>
+      <h4>- Priya, M.Sc. Biotechnology, 2nd Year</h4>
+    </div>
+    <div class="card">
+      <p>"I appreciate the user-friendly layout and the extensive details for every program. Truly helpful for career planning."</p>
+      <h4>- Arjun, B.Tech Mechanical, 4th Year</h4>
+    </div>
+    <div class="card">
+      <p>"Having all the program info in one place saved me countless hours. The portal is intuitive and informative."</p>
+      <h4>- Sneha, B.Com Accounting, 3rd Year</h4>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="about.html">About</a> | 
+      <a href="programs.html">Programs</a> | 
+      <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2025 College Hub | Mini Project in Web Technologies</p>
+  </footer>
+</body>
+</html>

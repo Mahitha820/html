@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Student Registration Form</title>
+    <style>
+      body {
+        background-color: navy;
+        font-family: Verdana;
+      }
+      h1 {
+        color: red;
+        text-align: center;
+      }
+      form {
+        background-color: black;
+        padding: 10px;
+        width: 250px;
+        margin: auto;
+        border: 1px solid white;
+      }
+      label {
+        display: block;
+        margin-top: 10px;
+        color: palegreen;
+      }
+      input,
+      select {
+        width: 80%;
+        padding: 15px;
+        margin-top: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Student Registration Form</h1>
+
+    
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" required />
+
+      <label for="course">Select Course:</label>
+      <select id="course" name="course" required>
+        <option value="">--Select--</option>
+        <option>MBBS</option>
+        <option>BBA</option>
+        <option>MS</option>
+        <option>Ph.D</option>
+        <option>MCA</option>
+      </select>
+
+      <label for="email">Email ID:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required />
+
+      <br /><br />
+      <input type="submit" value="Register" />
+      <input type="reset" value="Clear" />
+    </form>
+  </body>
+</html>
